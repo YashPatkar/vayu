@@ -75,4 +75,4 @@ This policy may be updated for a future release. Material changes will be noted 
 
 ## Contact
 
-Questions about this policy: open an issue on this repository.
+Questions about this policy: email support@yplabs.in.

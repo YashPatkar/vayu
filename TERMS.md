@@ -11,7 +11,7 @@ Vayu is free to download and use. These terms tell you what you may and may not 
 ## 2. You may not
 
 - Redistribute the Vayu installer or executable yourself, on any other website, store, or mirror.
-  Always point people to the official download.
+  Always point people to the official download: the Microsoft Store or https://vayu.yplabs.in.
 - Sell Vayu, or any copy, fork, or rebranded version of it.
 - Decompile or disassemble the executable, except to the extent a law in your
   country makes that right impossible to waive.
@@ -37,4 +37,4 @@ updated terms.
 
 ## 6. Contact
 
-Questions about these terms: open an issue on this repository.
+Questions about these terms: email support@yplabs.in.

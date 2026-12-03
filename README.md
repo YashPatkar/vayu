@@ -160,10 +160,8 @@ Full details: [Privacy Policy](PRIVACY.md).
 Vayu is free to download and use, at home or at work. This repo holds the app and its releases, not
 the source code. See the [Terms of Use](TERMS.md) (use it anywhere: yes; resell or rebrand it: no).
 
-## Feedback & issues
+## Feedback & support
 
-Found a bug or have an idea? [Open an issue](https://github.com/YashPatkar/vayu/issues).
+Found a bug or have an idea? Email **support@yplabs.in**. For a bug report, use the subject **`Vayu bug report`**, and say what happened, what you were doing, and your Vayu version (shown in Settings).
 
-If something breaks and you'd rather not post it publicly, email **yash.patkar2004@gmail.com** with
-the subject **`Vayu bug report`** (exactly that, so it doesn't get lost). Say what happened, what you
-were doing, and your Vayu version (shown in Settings).
+Website: https://vayu.yplabs.in · Microsoft Store: https://apps.microsoft.com/detail/9PCCLGGJJJG3
