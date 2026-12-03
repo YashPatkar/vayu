@@ -2,7 +2,8 @@
 <p align="center"><b>A free, fastest command palette launcher application that works completely offline for Windows.</b></p>
 
 <p align="center">
-  <a href="https://github.com/YashPatkar/vayu/releases/latest/download/vayu.exe"><b>Download for Windows</b></a> ·
+  <a href="https://apps.microsoft.com/detail/9PCCLGGJJJG3"><b>Get it from the Microsoft Store</b></a> ·
+  <a href="https://vayu.yplabs.in">Website</a> ·
   <a href="#why-people-switch">Why switch</a> ·
   <a href="#everything-it-does">Features</a> ·
   <a href="#side-by-side">Comparison</a> ·
@@ -14,7 +15,7 @@
 Press a shortcut. Type a name or a whole sentence. It's done in a moment.
 
 Vayu is a launcher like the ones you may already use, rebuilt from scratch to be **tiny, instant and
-private**. One small file (about 6 MB). No account. No subscription. No internet needed. It sits at **0% CPU**
+private**. One small app (about 8 MB). No account. No subscription. No internet needed. It sits at **0% CPU**
 while you're not using it, and shows the window in about **50 milliseconds** after you press the key.
 
 <p align="center">
@@ -26,15 +27,15 @@ while you're not using it, and shows the window in about **50 milliseconds** aft
   <img src="assets/screens/03-terminal.png" width="620" alt="Vayu's built-in terminal with tabs for Git Bash and Windows PowerShell">
 </p>
 
-## Download
+## Get Vayu
 
-**[⬇ Download vayu.exe](https://github.com/YashPatkar/vayu/releases/latest/download/vayu.exe)** (about 6 MB)
+**[Get it from the Microsoft Store](https://apps.microsoft.com/detail/9PCCLGGJJJG3)** · **[Website](https://vayu.yplabs.in)**
 
-1. Run it. There's no installer and no admin prompt. A short setup walks you through the rest.
-2. Tap the **Windows key**. That's it. (Want another shortcut? Pick it in setup or in Settings.)
+1. Open the Store page and click **Get**.
+2. Open Vayu once. A short setup walks you through the rest.
+3. Tap the **Windows key**. That is it. (Want another shortcut? Pick it in setup or in Settings.)
 
-Works on Windows 10 and 11 (64-bit). Nothing else to install. It starts with Windows from then on and
-updates itself.
+Works on Windows 10 and 11 (64-bit). Nothing else to install. The Store keeps it updated.
 
 ## Why people switch
 
