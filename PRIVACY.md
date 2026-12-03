@@ -65,6 +65,10 @@ offline they wait in a small file in your user folder and go out later.
 Your typed text, your searches, your files, your notes, your AI conversations, your AI key, or
 anything that says who you are. There is no account and nothing to sign in to.
 
+## This website
+
+The website (vayu.yplabs.in) uses Vercel Web Analytics to count visits: which pages are viewed, the country, the browser and device type, and which site sent the visitor. It sets no cookies, does not follow you across other sites and does not identify you. The Vayu app does not use it.
+
 ## Children
 
 Vayu is not directed at children and does not knowingly collect information from anyone.
