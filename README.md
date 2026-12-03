@@ -1,5 +1,5 @@
 <h1 align="center"><img src="assets/logo/logo.png" width="44" align="absmiddle" alt=""> Vayu</h1>
-<p align="center"><b>A free, fastest command palette launcher application that works completely offline for Windows.</b></p>
+<p align="center"><b>The fastest launcher for Windows. Tap the Windows key, type, done.</b><br>A native app launcher with developer tools, clipboard history, notes and optional AI, in 8 MB.</p>
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9PCCLGGJJJG3"><b>Get it from the Microsoft Store</b></a> ·
@@ -11,6 +11,16 @@
 </p>
 
 ---
+
+## What is Vayu?
+
+**Vayu is a native Windows launcher and developer toolkit.** It opens when you tap the Windows key, finds your apps, files, folders and code projects as you type, and adds the tools developers keep opening other apps for: free a port (`@ports`), end a frozen app (`@kill`), send an API request (`@api`), clipboard history, quick notes and a terminal. Optional AI answers questions using the AI you are already signed in to, your own API key, or a local model. Coding agents such as Claude Code, Codex and Cursor can ask Vayu to find your projects and files (read-only).
+
+- **Platform:** Windows 10 and 11, 64-bit. Written in Rust, about 8 MB, no web view.
+- **Category:** Windows app launcher, command palette, developer productivity tool.
+- **Similar to:** Flow Launcher, PowerToys Run and Command Palette, Raycast for Windows.
+- **Not related to:** the Indian defence systems called VayuAstra or Vayu Astra, or to any hardware launcher. This is software for Windows computers.
+- **Get it:** [Microsoft Store](https://apps.microsoft.com/detail/9PCCLGGJJJG3) · [Website](https://vayu.yplabs.in)
 
 Press a shortcut. Type a name or a whole sentence. It's done in a moment.
 
@@ -41,12 +51,12 @@ Works on Windows 10 and 11 (64-bit). Nothing else to install. The Store keeps it
 
 - **It's instant.** About 50 ms from your key press to the window drawn
   (measured on 23 November 2026 on a 144 Hz screen).
-- **It's light.** A 6 MB download, about 60 MB of memory after a full day of use, and 0% CPU when idle.
+- **It's light.** An 8 MB download, about 60 MB of memory after a full day of use, and 0% CPU when idle.
   Others take hundreds of megabytes of disk and memory, and keep working in the background.
   Built with Rust: native code with no runtime, and memory safe by design.
-- **It's free, really.** No paid plan, no "Pro" features, no trial that runs out. AI included, with your
-  own key or a model on your own PC.
-- **It's private.** Works offline. No account, no sign-in. Nothing you type ever leaves your PC
+- **It's free to use.** Free today, with no trial that runs out. AI is included, with your own key or a
+  model on your own PC.
+- **It's private.** Works offline. No account needed. Nothing you type ever leaves your PC
   unless you choose to use an online AI. Vayu only sends a few anonymous usage counts.
 - **It understands you.** Type "open notion" and it opens the app, or the website if you don't have
   the app. Type a whole sentence and it does every step.
@@ -80,6 +90,17 @@ Works on Windows 10 and 11 (64-bit). Nothing else to install. The Store keeps it
 - **Calculator.** Type `24*8/16`, press Enter to copy the answer.
 - **Quick notes** with `@`: jot something down without opening another app.
 
+### For developers
+
+- **`@ports`** shows what is using a port and stops it in two keys. **`@kill`** ends a frozen app.
+  Both sort by memory, newest, name or port.
+- **`@api`** sends an API request (REST, GraphQL) and shows the reply without opening another app.
+- **Find projects by name.** Vayu knows each code project by what it calls itself (its package.json,
+  Cargo.toml or pyproject name, README title and git remote), so "open the speakup project" works even
+  when the folder is named differently.
+- **Coding agents can ask Vayu.** In Settings > AI > MCP, connect Claude Code, Claude Desktop, Codex,
+  Cursor, VS Code, Gemini CLI or Windsurf. They can find your projects and files. Read-only, and it stays on your PC.
+
 ### AI, your way (optional)
 
 - **Use an AI you already have.** Sign in once to the Claude or ChatGPT app on your PC and Vayu works
@@ -87,8 +108,7 @@ Works on Windows 10 and 11 (64-bit). Nothing else to install. The Store keeps it
 - **Paste a screenshot** straight into Vayu AI (Ctrl+V) and ask about it.
 - **Bring your own AI**: a key from any cloud provider (Anthropic, OpenAI, Groq, Gemini and more), or
   a **model running on your own PC** (Ollama, llama.cpp) with no internet at all.
-- Your key goes straight from your PC to the provider you picked. No middleman, no markup, no
-  subscription.
+- Your key goes straight from your PC to the provider you picked. No middleman, no markup.
 - AI only steps in for sentences the built-in rules can't read. Everything else stays offline.
 
 ### For power users: Developer mode
@@ -116,7 +136,7 @@ Measured on the same laptop (Intel Core i5-12450H, 16 GB RAM, Windows 11), all t
 
 | | **Vayu** | Raycast | PowerToys Run |
 |---|---|---|---|
-| Space on disk | **6 MB** | 565 MB | 851 MB (PowerToys) |
+| Space on disk | **8 MB** (v0.5) | 565 MB | 851 MB (PowerToys) |
 | Memory after real use | **60 MB** | 348 MB | 111 MB |
 | Highest memory seen | **76 MB** | 428 MB | 278 MB |
 | CPU while idle | **0.00%** | 0.63% | 0.26% |
@@ -128,9 +148,20 @@ Measured on the same laptop (Intel Core i5-12450H, 16 GB RAM, Windows 11), all t
 *Memory is the working set reported by Windows; for Raycast and PowerToys Run it includes their helper
 process (highest memory is the main process alone). Idle CPU is measured over 30 seconds with each launcher hidden. Your numbers will differ by PC.*
 
+## Choosing a launcher
+
+| | Good at |
+|---|---|
+| **Vayu** | Small and fast, developer tools (`@ports`, `@kill`, `@api`), finds projects by name, coding agents can use it, no account needed |
+| **Raycast for Windows** | The largest extension store and a polished interface; also on Mac |
+| **Flow Launcher** | Open source, with a large community plugin ecosystem |
+| **PowerToys Run / Command Palette** | Made by Microsoft, open source, installed with PowerToys |
+
+Pick the one that fits how you work. If you want a small native launcher with developer tools, try Vayu.
+
 ## Privacy
 
-**What you type, search and open stays on your PC.** Vayu has no account and nothing to sign in to.
+**What you type, search and open stays on your PC.** You do not need an account to use Vayu.
 
 - **Offline by default.** Besides the usage counts below, only two things go online, and only if you
   use them: an online AI you set up yourself, and the update check (which sends nothing about you).
